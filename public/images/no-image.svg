@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f1ece4"/>
+  <circle cx="200" cy="150" r="78" fill="#fbfaf7" stroke="#d9cfc0" stroke-width="4"/>
+  <circle cx="200" cy="150" r="54" fill="none" stroke="#d9cfc0" stroke-width="3"/>
+  <path d="M118 96v108M108 96v34a10 10 0 0 0 20 0V96" stroke="#b8ab97" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M282 96c-12 14-12 46 0 58v50" stroke="#b8ab97" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="200" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#9b8f7d">Belum ada foto</text>
+</svg>
