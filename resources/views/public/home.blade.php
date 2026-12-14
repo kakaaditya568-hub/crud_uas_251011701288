@@ -58,7 +58,6 @@
             <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
                 <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
                 <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
-                <li class="nav-item"><a class="btn btn-light btn-sm ms-md-2" href="{{ route('login') }}"><i class="bi bi-person"></i> Masuk admin</a></li>
             </ul>
         </div>
     </div>
